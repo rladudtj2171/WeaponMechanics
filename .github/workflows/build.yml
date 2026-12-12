@@ -26,8 +26,8 @@ jobs:
       - name: Upload All Built Jars
         uses: actions/upload-artifact@v4
         with:
-          name: WeaponMechanicsCosmetics-26.3-RELEASE
-          path: build/libs/WeaponMechanicsCosmetics-*.jar
+          name: WeaponMechanics-26.3-RELEASE
+          path: build/libs/WeaponMechanics-*.jar
 
       - name: Create GitHub Release and Upload JAR
         env:
