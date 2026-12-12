@@ -35,11 +35,11 @@ jobs:
         run: |
           TAG="${{ github.ref_name }}"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" build/libs/WeaponMechanicsCosmetics-*.jar --clobber
+            gh release upload "$TAG" build/libs/WeaponMechanics-*.jar --clobber
             gh release edit "$TAG" --latest --draft=false --prerelease=false
           else
             gh release create "$TAG" \
-              build/libs/WeaponMechanicsCosmetics-*.jar \
+              build/libs/WeaponMechanics-*.jar \
               --title "Release $TAG" \
               --notes "Automated cloud release for version $TAG." \
               --latest
