@@ -2,7 +2,7 @@
 # Core Minecraft dependencies
 brigadier = "1.3.10"
 paper = "1.21.11-R0.1-SNAPSHOT"
-packetEvents = "2.9.1"
+packetEvents = "2.14.0"
 
 # External "hooks" or plugins that we might interact with
 geyser = "2.7.2-SNAPSHOT"
@@ -16,9 +16,9 @@ worldguard = "7.0.14"
 # Shaded dependencies
 annotations = "26.0.2"
 bstats = "3.1.0"
-commandApi = "11.1.0"
+commandApi = "12.1.0"
 fastUtil = "8.5.18"
-foliaScheduler = "0.7.5"
+foliaScheduler = "0.8.0"
 gson = "2.13.1"
 hikariCp = "5.1.0"
 jsonSimple = "1.1.1"
